@@ -12,7 +12,16 @@ For this week, we decided to combine the following aspects of our projects.
 
 ## Design question to be answered by the prototype
 
+My design question this week is does this collaborative prototype still keeps the competitive edge (and targeted design question) of my own previous prototype. 
+
+Do players feel a sense of urgency and competition with each other?
+
 ## List of questions for playtesters
+* How did you feel when playing with the other playtester? (Competitive, stressed, urgent, fun, etc.)
+
+* Did you look over to the other screen to see what the other player was doing?
+
+* How does the controls affect your performance?
 
 ### Post-Playtesting 
 
