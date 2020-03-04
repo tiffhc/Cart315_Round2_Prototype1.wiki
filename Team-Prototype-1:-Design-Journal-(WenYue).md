@@ -92,7 +92,7 @@ Most playtesters would like to have a special key to collect the objects in the 
 
 Most playtesters would like to have the character to jump, so they can explore the upper part of the room.
 
-It will be cool if the player will be able to sabotage the other player, for example, they can use special items to break the game objects in the other room to interrupt/disturb their gameplay.
+It will be great if the player will be able to sabotage the other player, for example, they can use special items to break the game objects in the other room to interrupt/disturb their gameplay.
 
 <br>
 
@@ -107,6 +107,10 @@ It will be great to show the puzzle-solving progress of the other player, it inc
 
 ## Reflection on the result of playtesting:
 
+We had an unexpected bug with the first group of the playtesters. The characters were clipping and they were able to escape the room through the wall. We did some playtesters on our own, but we mainly tested on the functions and mechanisms. We will remember to test every corner of the scene for our next game prototype.
 
+Multiple players and the split-screen gives more possible outcomes to the game, players can choose to collaborate or to compete with the other player. And this can be affected by the player's past experiences, relationship with the other player, and most importantly, the game setting. For the next step, we are thinking of starting the characters in separate rooms and have them compete with each other first, and if both of them were able to escape from the individual room, they will be both inside a room and have to work together to find the way out (Big escape room contains two small escape room).
+
+We believe that a specific keypress to collect game objects will be useful in our game. We would also like to add the puzzle-solving progress UIs in the scene, and maybe create a sabotage system to improve the player's gameplay experience. We also think the special character movement animations will work better than a verbal communication system as it challenges the players to send messages and clues in a specific way.
 
 <br>
