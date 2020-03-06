@@ -48,7 +48,7 @@ https://assetstore.unity.com/packages/3d/handpainted-keys-42044
 
 <br>
 
-- Mega-Fantasy Props Pack
+-Mega-Fantasy Props Pack
 
 https://assetstore.unity.com/packages/3d/environments/fantasy/mega-fantasy-props-pack-87811
 
