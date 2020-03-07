@@ -2,6 +2,8 @@
 
 This is a multi-player escape room game. The players will be moving around the room to interact with the objects in the room and find a way out. The player who first touches the cactus (which is located outside the room) is the winner. 
 
+We are planning to add a background story to this game if we are choosing this prototype as the final game prototype. We were thinking to give some the players some special relationship (couples, friends, etc) and put them in a special context (wedding, trip, etc). The players entered this escape room game world unexpectedly, and they have to find a way to escape from the room and go back to their original world. There will also be a hidden story behind the escape room world, maybe it's a lost castle where the owner was trapped in the castle after he was murdered. The players have to escape and find out the truth at the same time.
+
 
 <br>
 
