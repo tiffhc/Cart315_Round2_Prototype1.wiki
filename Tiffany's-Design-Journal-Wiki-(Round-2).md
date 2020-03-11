@@ -47,7 +47,7 @@ This however did now affect the rest of the playtesters team.
 ## Reflection on result of playtest
 Upon further discussing with my teammate, we arrived at the following conclusions together:
 
-* Improve on environment interaction feedback. Mutually agreed to implement some sort of cue (visual, audio) so that players would know what to interact with. The balance and mystery of the escape puzzle should however be kept in mind (as in not give too many clues). 
+* Improve on environment interaction feedback (Puzzle-solve interaction UI). Mutually agreed to implement some sort of cue (visual, audio) so that players would know what to interact with. The balance and mystery of the escape puzzle should however be kept in mind (as in not give too many clues). 
 
 * Implement a pick up button rather than having the character collide with the interactive items. 
 
@@ -55,5 +55,4 @@ Upon further discussing with my teammate, we arrived at the following conclusion
 
 * If we are hoping to have a complete individual competitive game play, we will stick the rooms together and move the doors to the opposite side, so that they open on the outer edge and the characters don't end up seeing each other. 
 
-
-
+* We are also considering a sabotage/helping each other system that may make the game more interesting. 
