@@ -47,12 +47,13 @@ This however did now affect the rest of the playtesters team.
 ## Reflection on result of playtest
 Upon further discussing with my teammate, we arrived at the following conclusions together:
 
-* Improve on environment interaction feedback. Mutually agreed to implement some sort of cue (visual, audio) so that players would know what to interact with. The balance and mystery of the escape puzzle should however be kept in mind, 
+* Improve on environment interaction feedback. Mutually agreed to implement some sort of cue (visual, audio) so that players would know what to interact with. The balance and mystery of the escape puzzle should however be kept in mind (as in not give too many clues). 
 
 * Implement a pick up button rather than having the character collide with the interactive items. 
 
 * Try to fix the clipping issue of character running through the wall (defeats the whole purpose of the escape room puzzle). Adjust the turning rate so that it is slightly faster (smoother controls). 
 
-* If we are hoping to have a complete individual competitive gameplay, we will stick the rooms together and move the doors to the opposite side, so that they open on the outer edge and the characters don't end up seeing each other. 
+* If we are hoping to have a complete individual competitive game play, we will stick the rooms together and move the doors to the opposite side, so that they open on the outer edge and the characters don't end up seeing each other. 
+
 
 
